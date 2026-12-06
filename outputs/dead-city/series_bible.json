@@ -1,0 +1,22 @@
+{
+  "series_title": "DEAD CITY",
+  "style": "2D stick-figure dark-apocalypse cartoon (Option B)",
+  "language": "English",
+  "characters": {
+    "Marcus Vance": "Former deputy, khaki uniform + sheriff hat (protagonist)",
+    "Victor Hale": "Marcus's former partner, dark navy shirt",
+    "Elena Vance": "Marcus's wife",
+    "Noah Vance": "Marcus's young son",
+    "Ray Carter": "Survivor in gray jacket who rescues Marcus",
+    "Devon Carter": "Ray's young son",
+    "Leo Park": "Quick-thinking scavenger in red cap (voice on tank radio)"
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "title": "The Hospital",
+      "source_ref": "https://youtu.be/fZlDtwPdjRw",
+      "status": "in_progress"
+    }
+  ]
+}
